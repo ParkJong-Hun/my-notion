@@ -37,3 +37,5 @@ JavaScript와 Jscript 두 스크립트의 표준이 필요해 ECMA가 표준 작
 - async, await 지원
 - Object.values(), entires() 지원
 - 문자열 관련 메소드 다수 지원
+
+[ESM%20292f37315c4480b1a60df66e5a6049b8](ESM%20292f37315c4480b1a60df66e5a6049b8)
