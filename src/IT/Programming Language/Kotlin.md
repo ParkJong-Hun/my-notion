@@ -16,6 +16,8 @@
 
 [stdlib%201bef37315c44808faa2cdfc9d36fc484](stdlib%201bef37315c44808faa2cdfc9d36fc484)
 
+[Kotlinx%20Serialization%2033ef37315c44800fb43be89b9f7e6296](Kotlinx%20Serialization%2033ef37315c44800fb43be89b9f7e6296)
+
 ## Primitive Type
 
 [String%20fb0cb56294464cfdb4b94e202416dede](String%20fb0cb56294464cfdb4b94e202416dede)
